@@ -8,7 +8,7 @@ export default function ProjectsSection() {
         <>
           <p className="eyebrow">Technical work</p>
           <h2 id="projects-heading" className="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight text-white">Selected Engineering &amp; Automation Projects</h2>
-          <p className="mt-4 max-w-3xl text-base text-gray-300 leading-relaxed">Practical marketing systems and workflows, documented with their business context, architecture and evidence limits.</p>
+          <p className="mt-4 max-w-3xl text-base text-gray-300 leading-relaxed">AI applications, marketing infrastructure and automation systems built to solve practical business problems.</p>
         </>
         <div className="mt-10 grid gap-5 lg:grid-cols-3">
           {PROJECTS.map((project) => (

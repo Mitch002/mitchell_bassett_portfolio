@@ -51,7 +51,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
             <section aria-labelledby="value"><h2 id="value" className="text-2xl font-semibold text-white">Business value</h2><p className="mt-4 text-gray-300 leading-relaxed">{project.value}</p></section>
           </div>
           <aside className="space-y-8 lg:border-l lg:border-white/10 lg:pl-8">
-            <section><h2 className="eyebrow">Validation and evidence</h2><p className="mt-4 text-sm text-gray-300 leading-relaxed">{project.validation}</p></section>
+            {project.validation && <section><h2 className="eyebrow">Validation</h2><p className="mt-4 text-sm text-gray-300 leading-relaxed">{project.validation}</p></section>}
             <section><h2 className="eyebrow">Scope</h2><p className="mt-4 text-sm text-gray-300 leading-relaxed">{project.scope}</p></section>
             <Link href="/#contact" className="inline-block text-sm font-semibold text-mint-neon underline underline-offset-4 hover:text-white">Discuss this work</Link>
           </aside>
