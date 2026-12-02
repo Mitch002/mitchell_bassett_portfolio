@@ -9,13 +9,14 @@ const study = CASE_STUDIES["full-funnel-revenue-automation-system"];
 export const metadata: Metadata = {
   title: `${study.title} — ${study.company} | Mitchell Bassett`,
   description: study.positioning,
+  alternates: { canonical: "/work/full-funnel-revenue-automation-system" },
 };
 
 export default function FullFunnelRevenueAutomationPage() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main-content">
         <CaseStudyLayout study={study} />
       </main>
       <Footer />

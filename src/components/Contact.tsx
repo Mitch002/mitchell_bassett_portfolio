@@ -14,7 +14,7 @@ export default function Contact() {
               Contact
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white tracking-tight">
-              Let&apos;s Talk About Your Team
+              Let&apos;s Build Better Growth Systems
             </h2>
           </motion.div>
 
@@ -22,9 +22,10 @@ export default function Contact() {
             variants={itemVariants}
             className="mt-5 text-base text-gray-400 leading-relaxed max-w-xl mx-auto"
           >
-            I&apos;m interested in growth marketing, marketing operations,
-            CRM, and marketing automation roles. If my experience fits what
-            your team needs, I&apos;d welcome a conversation.
+            I&apos;m interested in full-time opportunities where growth strategy,
+            marketing operations, data and technology come together. If your team
+            needs someone who connects marketing execution with technical
+            problem-solving, I&apos;d welcome a conversation.
           </motion.p>
 
           <motion.div

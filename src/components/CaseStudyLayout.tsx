@@ -138,10 +138,10 @@ export default function CaseStudyLayout({ study }: CaseStudyLayoutProps) {
           </AnimatedSection>
         ))}
 
-        {/* Why This Demonstrates GTM Engineering */}
+        {/* Capabilities demonstrated */}
         <AnimatedSection>
           <motion.div variants={itemVariants} className="mb-16">
-            <SectionLabel>Why This Demonstrates GTM Engineering</SectionLabel>
+            <SectionLabel>Capabilities demonstrated</SectionLabel>
             <div className="rounded-xl bg-white/[0.02] border border-white/10 p-6">
               <ul className="space-y-2.5">
                 {study.demonstrates.map((item, i) => (

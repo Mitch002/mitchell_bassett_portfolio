@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Experience & Skills | Mitchell Bassett",
   description:
     "Explore Mitchell Bassett's experience in growth marketing, marketing operations, CRM automation, paid acquisition, and analytics.",
+  alternates: { canonical: "/experience" },
 };
 
 export default function ExperiencePage() {
@@ -31,8 +32,8 @@ export default function ExperiencePage() {
               independent business ownership, and technical field operations.
             </p>
             <p className="mt-5 text-sm text-gray-400 max-w-3xl leading-relaxed">
-              Roles of interest: growth marketing, marketing operations, CRM and lifecycle marketing,
-              performance marketing, and marketing automation.
+              Roles of interest: growth marketing, marketing operations, marketing engineering,
+              CRM and lifecycle marketing, performance marketing, and marketing automation.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="mailto:bassettmitchell7@gmail.com" className="inline-flex items-center rounded-full bg-indigo-electric px-6 py-3 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mint-neon">
