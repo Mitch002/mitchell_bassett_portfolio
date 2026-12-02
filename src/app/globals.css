@@ -7,6 +7,31 @@
   --foreground: #ededed;
 }
 
+.eyebrow {
+  color: #5eead4;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.hero-surface {
+  background:
+    linear-gradient(90deg, transparent 49.9%, rgba(94, 234, 212, 0.035) 50%, transparent 50.1%) 0 0 / 7.5rem 7.5rem,
+    linear-gradient(transparent 49.9%, rgba(94, 234, 212, 0.035) 50%, transparent 50.1%) 0 0 / 7.5rem 7.5rem;
+  mask-image: linear-gradient(to bottom, transparent, black 30%, black 75%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid #5eead4;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
 body {
   color: var(--foreground);
   background: var(--background);

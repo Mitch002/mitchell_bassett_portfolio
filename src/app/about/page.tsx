@@ -7,13 +7,14 @@ export const metadata: Metadata = {
   title: "About | Mitchell Bassett",
   description:
     "Builder at core. Learn about the person behind the systems, strategy, and execution.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main-content">
         <AboutContent />
       </main>
       <Footer />

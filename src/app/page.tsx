@@ -1,9 +1,9 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import ProofStrip from "@/components/ProofStrip";
+import ExpertisePillars from "@/components/ExpertisePillars";
+import ProjectsSection from "@/components/ProjectsSection";
 import ExperiencePreview from "@/components/ExperiencePreview";
 import SelectedWork from "@/components/SelectedWork";
-import AutomationsSection from "@/components/AutomationsSection";
 import HowIThink from "@/components/HowIThink";
 import StackGrid from "@/components/StackGrid";
 import Contact from "@/components/Contact";
@@ -13,12 +13,12 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
-        <ProofStrip />
-        <ExperiencePreview />
+        <ExpertisePillars />
+        <ProjectsSection />
         <SelectedWork />
-        <AutomationsSection />
+        <ExperiencePreview />
         <HowIThink />
         <StackGrid />
         <Contact />
